@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PLAYBACK 2000</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="header-inner">
+            <h1 class="logo">
+                <a href="#home">PLAYBACK 2000</a>
+            </h1>
+
+            <nav class="gnb" id="mainNavigation">
+                <ul>
+                    <li><a href="#home">HOME</a></li>
+                    <li><a href="#about">ABOUT</a></li>
+                    <li><a href="#collection">COLLECTION</a></li>
+                    <li><a href="#archive">ARCHIVE</a></li>
+                    <li><a href="#new">NEW DROP</a></li>
+                </ul>
+            </nav>
+
+            <button type="button" class="menu-btn" aria-label="메뉴 열기" aria-controls="mainNavigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="home" class="main-visual">
+
+            <div class="visual-image">
+                <img id="mainVisualImage" src="img/main-visual-sakura.png" alt="브라운관 TV 속 카드캡터 체리" width="1122"
+                    height="1402">
+            </div>
+
+            <div class="visual-text">
+                <p class="sub-title">MAGICAL MEMORY SHOP</p>
+
+                <h2>Rewind<br>Your Magic.</h2>
+
+                <p class="description">
+                    어릴 적 좋아했던 반짝임을 다시.<br>
+                    잊고 있던 취향을 지금의 일상으로.
+                </p>
+
+                <a href="#collection" class="btn">
+                    EXPLORE COLLECTION
+                </a>
+            </div>
+
+            <div class="scroll-down">
+                <a href="#about">SCROLL TO DISCOVER ↓</a>
+            </div>
+
+        </section>
+
+        <section id="about" class="about">
+
+            <div class="inner">
+
+                <div class="section-title">
+                    <span>01. OUR STORY</span>
+                    <h2>Still Believe in Magic?</h2>
+                </div>
+
+                <div class="about-content">
+
+                    <div class="about-image">
+                        <img src="img/about-01.png" alt="추억의 마법소녀 아이템">
+                    </div>
+
+                    <div class="about-text">
+                        <h3>Magic Never Gets Old.</h3>
+
+                        <p>
+                            좋아하는 애니메이션을 기다리던 오후,<br>
+                            보물처럼 간직했던 작은 장난감,<br>
+                            마법을 사용할 수 있을 거라 믿었던 순간.
+                        </p>
+
+                        <p>
+                            PLAYBACK 2000은 그 시절의 추억과
+                            오늘의 취향을 연결하는 캐릭터 셀렉트숍입니다.
+                        </p>
+
+                        <p>
+                            오래된 기억부터 새로운 설렘까지.<br>
+                            당신만의 작은 마법을 발견해 보세요.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="collection" class="collection">
+
+            <div class="inner">
+
+                <div class="section-title">
+                    <span>02. COLLECTION</span>
+                    <h2>Pick Your Magic.</h2>
+                    <p>당신의 취향을 완성하는 작은 마법.</p>
+                </div>
+
+                <div class="category">
+                    <button type="button" class="active" data-category="all" aria-pressed="true">
+                        ALL
+                    </button>
+                    <button type="button" data-category="plush" aria-pressed="false">
+                        PLUSH
+                    </button>
+                    <button type="button" data-category="keyring" aria-pressed="false">
+                        KEYRING
+                    </button>
+                    <button type="button" data-category="figure" aria-pressed="false">
+                        FIGURE
+                    </button>
+                    <button type="button" data-category="lifestyle" aria-pressed="false">
+                        LIFESTYLE
+                    </button>
+                </div>
+
+                <ul class="product-list">
+
+                    <li class="product" data-category="plush">
+                        <div class="product-image">
+                            <img src="img/chikwa (1).webp" alt="치이카와 마스코트 인형">
+                        </div>
+                        <div class="product-info">
+                            <span class="brand">CHIIKAWA</span>
+                            <h3>치이카와 마스코트 인형</h3>
+                            <p class="price">18,000원</p>
+                        </div>
+                    </li>
+
+                    <li class="product" data-category="keyring">
+                        <div class="product-image">
+                            <img src="img/ww02.jpg" alt="카드캡터 체리 봉인의 지팡이 키링">
+                        </div>
+                        <div class="product-info">
+                            <span class="brand">CARDCAPTOR SAKURA</span>
+                            <h3>봉인의 지팡이 키링</h3>
+                            <p class="price">15,000원</p>
+                        </div>
+                    </li>
+
+                    <li class="product" data-category="lifestyle">
+                        <div class="product-image">
+                            <img src="img/190031364_597171_s.jpg" alt="세일러문 변신 컴팩트 거울">
+                        </div>
+                        <div class="product-info">
+                            <span class="brand">SAILOR MOON</span>
+                            <h3>변신 컴팩트 거울</h3>
+                            <p class="price">24,000원</p>
+                        </div>
+                    </li>
+
+                    <li class="product" data-category="figure">
+                        <div class="product-image">
+                            <img src="img/2.jpeg" alt="다마고치 미니 피규어">
+                        </div>
+                        <div class="product-info">
+                            <span class="brand">TAMAGOTCHI</span>
+                            <h3>다마고치 미니 피규어</h3>
+                            <p class="price">12,000원</p>
+                        </div>
+                    </li>
+
+                    <li class="product" data-category="plush">
+                        <div class="product-image">
+                            <img src="img/22.png" alt="슈가바니즈 봉제인형">
+                        </div>
+                        <div class="product-info">
+                            <span class="brand">SUGARBUNNIES</span>
+                            <h3>슈가바니즈 봉제인형</h3>
+                            <p class="price">28,000원</p>
+                        </div>
+                    </li>
+
+                    <li class="product" data-category="keyring">
+                        <div class="product-image">
+                            <img src="img/333.webp" alt="모후산드 고양이 키링">
+                        </div>
+                        <div class="product-info">
+                            <span class="brand">MOFUSAND</span>
+                            <h3>모후산드 고양이 키링</h3>
+                            <p class="price">16,000원</p>
+                        </div>
+                    </li>
+
+                    <li class="product" data-category="lifestyle">
+                        <div class="product-image">
+                            <img src="img/4444.png" alt="캐릭캐릭 체인지 파우치">
+                        </div>
+                        <div class="product-info">
+                            <span class="brand">SHUGO CHARA!</span>
+                            <h3>수호캐릭터 파우치</h3>
+                            <p class="price">21,000원</p>
+                        </div>
+                    </li>
+
+                    <li class="product" data-category="figure">
+                        <div class="product-image">
+                            <img src="img/nendo.jpg" alt="꼬마마법사 레미 미니 피규어">
+                        </div>
+                        <div class="product-info">
+                            <span class="brand">OJAMAJO DOREMI</span>
+                            <h3>넨드로이드 도~#과! 꼬마 마법사 레미 춘풍 도레미 non스케일 ABS&PVC제 도장필 가동 피규어</h3>
+                            <p class="price">60,800</p>
+                        </div>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+        <section id="archive" class="archive">
+
+            <div class="inner">
+
+                <div class="section-title">
+                    <span>03. MAGICAL ARCHIVE</span>
+                    <h2>Back to the Sparkle.</h2>
+                    <p>우리가 사랑했던 그 시절의 세계.</p>
+                </div>
+
+                <div class="archive-list">
+
+                    <div class="archive-item">
+                        <div class="archive-image">
+                            <img src="img/archive-01.jpg" alt="마법소녀 컬렉션">
+                        </div>
+                        <div class="archive-text">
+                            <span>VOL. 01</span>
+                            <h3>Magical Girls</h3>
+                            <p>우리에게 마법을 꿈꾸게 했던 소녀들.</p>
+                        </div>
+                    </div>
+
+                    <div class="archive-item">
+                        <div class="archive-image">
+                            <img src="img/archive-02.png" alt="2000년대 디지털 장난감">
+                        </div>
+                        <div class="archive-text">
+                            <span>VOL. 02</span>
+                            <h3>Digital Memories</h3>
+                            <p>작은 화면 속에 담겨 있던 커다란 세계.</p>
+                        </div>
+                    </div>
+
+                    <div class="archive-item">
+                        <div class="archive-image">
+                            <img src="img/archive-03.png" alt="캐릭터 굿즈 컬렉션">
+                        </div>
+                        <div class="archive-text">
+                            <span>VOL. 03</span>
+                            <h3>Kawaii Never Dies</h3>
+                            <p>시간이 지나도 변하지 않는 귀여움.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="new" class="new-drop">
+
+            <div class="inner">
+
+                <div class="section-title">
+                    <span>04. NEW DROP</span>
+                    <h2>New Little Magic.</h2>
+                    <p>새롭게 찾아온 우리의 최애.</p>
+                </div>
+
+                <div class="new-content">
+
+                    <div class="new-main">
+                        <img src="img/new-main.png" alt="신규 마법소녀 컬렉션">
+                        <div class="new-text">
+                            <span>NEW COLLECTION</span>
+                            <h3>Magical Memories</h3>
+                            <p>다시 시작되는 반짝이는 순간.</p>
+                        </div>
+                    </div>
+
+                    <ul class="new-list">
+
+                        <li>
+                            <img src="img/new-01.png" alt="리본 참 키링">
+                            <h3>Ribbon Charm Keyring</h3>
+                            <p>14,000원</p>
+                        </li>
+
+                        <li>
+                            <img src="img/new-02.png" alt="매지컬 카드 스티커">
+                            <h3>Magical Card Sticker</h3>
+                            <p>8,000원</p>
+                        </li>
+
+                        <li>
+                            <img src="img/new-03.png" alt="스타더스트 컴팩트">
+                            <h3>Stardust Compact</h3>
+                            <p>23,000원</p>
+                        </li>
+
+                        <li>
+                            <img src="img/new-04.png" alt="시크릿 리본 파우치">
+                            <h3>Secret Ribbon Pouch</h3>
+                            <p>19,000원</p>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer id="footer">
+
+        <div class="inner">
+
+            <div class="footer-top">
+                <h2>Keep Your Magic Close.</h2>
+                <p>당신이 사랑했던 모든 반짝임을 곁에.</p>
+            </div>
+
+            <div class="footer-bottom">
+
+                <div class="footer-brand">
+                    <h2>PLAYBACK 2000</h2>
+                    <p>MAGICAL MEMORY SHOP</p>
+                </div>
+
+                <div class="footer-menu">
+                    <ul>
+                        <li><a href="#home">HOME</a></li>
+                        <li><a href="#about">ABOUT</a></li>
+                        <li><a href="#collection">COLLECTION</a></li>
+                        <li><a href="#archive">ARCHIVE</a></li>
+                        <li><a href="#new">NEW DROP</a></li>
+                    </ul>
+                </div>
+
+                <div class="copyright">
+                    <p>© 2026 PLAYBACK 2000.</p>
+                    <p>ALL RIGHTS RESERVED.</p>
+                </div>
+
+                <a href="#home" class="top-btn">BACK TO TOP ↑</a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+</body>
+</html>
