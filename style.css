@@ -179,11 +179,6 @@ section:not(.main-visual) {
     margin-bottom: 30px;
 }
 
-.sub-title::before {
-    content: "✧";
-    font-size: 24px;
-}
-
 .visual-text h2 {
     font-size: clamp(64px, 8.5vw, 160px);
     font-weight: 500;
@@ -248,12 +243,6 @@ section:not(.main-visual) {
     letter-spacing: -0.05em;
 }
 
-.section-title h2::after {
-    content: " ✧";
-    font-size: 0.48em;
-    vertical-align: top;
-}
-
 .section-title > p {
     font-size: 15px;
     margin-top: 20px;
@@ -300,13 +289,6 @@ section:not(.main-visual) {
     font-size: 16px;
     line-height: 2;
     margin-bottom: 24px;
-}
-
-.about-text::after {
-    content: "✦";
-    display: block;
-    font-size: 32px;
-    margin-top: 40px;
 }
 
 .collection {
@@ -541,13 +523,6 @@ section:not(.main-visual) {
 .footer-top {
     padding-bottom: 60px;
     text-align: center;
-}
-
-.footer-top::before {
-    content: "✧";
-    display: block;
-    font-size: 40px;
-    margin-bottom: 20px;
 }
 
 .footer-top h2 {
@@ -929,4 +904,67 @@ section:not(.main-visual) {
         animation: none !important;
     }
 
+}
+
+/* Hero lettering: the existing line breaks and typography are preserved. */
+.visual-letter {
+    animation: visual-letter-fade-in 420ms ease-out backwards;
+    animation-delay: var(--letter-delay, 0ms);
+}
+
+@keyframes visual-letter-fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Scroll reveal runs once when content comes into view. */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(16px);
+}
+
+.scroll-reveal.is-visible {
+    animation: reveal-in 520ms ease-out var(--reveal-delay, 0ms) both;
+}
+
+@keyframes reveal-in {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Keep keyboard focus visible even before the observer fires. */
+.scroll-reveal:focus-within {
+    opacity: 1;
+    transform: none;
+    animation: none;
+}
+
+/* Lightweight, click-through cursor sparkle canvas. */
+.cursor-sparkle {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10000;
+    pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .visual-letter,
+    .scroll-reveal,
+    .scroll-reveal.is-visible {
+        opacity: 1;
+        transform: none;
+        animation: none;
+    }
+
+    .cursor-sparkle {
+        display: none;
+    }
 }
